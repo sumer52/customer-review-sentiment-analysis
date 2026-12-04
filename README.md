@@ -256,4 +256,4 @@ See [`models/MODEL_CARD.md`](models/MODEL_CARD.md) for the model's intended use 
 
 ## License
 
-No license has been declared for this repository. Add a `LICENSE` file (e.g. MIT) if you intend others to reuse the code or model.
+Released under the [MIT License](LICENSE) — © 2026 sumer52. You are free to use, modify, and distribute this project, including commercially, provided the copyright notice and permission notice are retained.
