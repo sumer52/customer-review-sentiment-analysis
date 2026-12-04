@@ -1,0 +1,122 @@
+{
+  "runtime_versions": {
+    "python": "3.13.15",
+    "scikit_learn": "1.9.1",
+    "pandas": "3.0.6",
+    "joblib": "1.6.0"
+  },
+  "dataset_rows": 10000,
+  "unique_review_texts": 300,
+  "language_support": "English + selected Romanized Hinglish/Tenglish and Hindi/Telugu-script phrase normalization; not benchmarked on a labeled multilingual test set",
+  "train_rows": 8000,
+  "test_rows": 2000,
+  "train_unique_texts": 240,
+  "test_unique_texts": 60,
+  "train_test_text_overlap": 0,
+  "class_counts": {
+    "Negative": 3333,
+    "Neutral": 3333,
+    "Positive": 3334
+  },
+  "split_strategy": "5-fold StratifiedGroupKFold holdout fold; groups=exact review_text",
+  "cv_strategy": "3-fold StratifiedGroupKFold on training rows; groups=exact review_text",
+  "best_cv_macro_f1": 1.0,
+  "best_params": {
+    "classifier__C": 0.5,
+    "tfidf__ngram_range": [
+      1,
+      1
+    ],
+    "tfidf__sublinear_tf": true
+  },
+  "accuracy": 1.0,
+  "macro_precision": 1.0,
+  "macro_recall": 1.0,
+  "macro_f1": 1.0,
+  "weighted_precision": 1.0,
+  "weighted_recall": 1.0,
+  "weighted_f1": 1.0,
+  "macro_roc_auc_ovr": 1.0,
+  "classification_report": {
+    "Negative": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 669.0
+    },
+    "Neutral": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 664.0
+    },
+    "Positive": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 667.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2000.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2000.0
+    }
+  },
+  "confusion_matrix_labels": [
+    "Negative",
+    "Neutral",
+    "Positive"
+  ],
+  "confusion_matrix": [
+    [
+      669,
+      0,
+      0
+    ],
+    [
+      0,
+      664,
+      0
+    ],
+    [
+      0,
+      0,
+      667
+    ]
+  ],
+  "comparison": [
+    {
+      "model": "Multinomial Naive Bayes",
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0
+    },
+    {
+      "model": "Linear SVM",
+      "accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0
+    }
+  ],
+  "dataset_sha256": "743d72f2d6c9117c0306e2f27181ee8f8603bd9459e47bfc1984cbbbd6b0e643",
+  "review_text_duplicates_beyond_first": 9700,
+  "median_review_words": 17.0,
+  "mean_review_words": 16.2982
+}

@@ -1,0 +1,9 @@
+﻿language_example,review_text,illustrative_expected_label
+Hinglish,"Yeh phone bahut accha hai, battery bhi mast hai.",Positive
+Hinglish,"Iska camera bahut bekar hai, mujhe pasand nahi aaya.",Negative
+Hinglish,Package mein charger aur short cable tha.,Neutral
+Tenglish,"Ee phone chala bagundi, battery super undi.",Positive
+Tenglish,"Ee product chala bagoledu, quality waste ga undi.",Negative
+Tenglish,Package lo charger mariyu short cable unnayi.,Neutral
+Telugu script,"ఈ ఫోన్ చాలా బాగుంది, బ్యాటరీ కూడా బాగుంది.",Positive
+Telugu script,"ఈ ఉత్పత్తి బాగోలేదు, నాకు నచ్చలేదు.",Negative
