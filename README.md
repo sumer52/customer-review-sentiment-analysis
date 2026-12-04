@@ -5,6 +5,7 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-app-FF4B4B?logo=streamlit&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-4%20passing-brightgreen)
 ![Status](https://img.shields.io/badge/status-educational%20demo-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
 
 End-to-end NLP/ML project that classifies customer reviews as **Positive**, **Negative**, or **Neutral**. It ships a reproducible training script, a tuned serialized scikit-learn pipeline, a Streamlit app for single reviews and CSV batches, a notebook walkthrough, and full evaluation artifacts.
 
